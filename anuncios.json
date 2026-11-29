@@ -3,6 +3,14 @@
   "mapa": "Corral 8021 Lan-C",
   "destacados": [
     {
+      "titulo": "Hoy culto dominical a las 18:00 hrs",
+      "fecha": "Domingo 29 de noviembre · 18:00 hrs · Templo",
+      "texto": "Hoy el culto dominical es a las 18:00 hrs en el templo. Coordina y predica el Hno. Jorge Novoa. ¡Te esperamos!",
+      "dia": "2026-11-29",
+      "hasta": "2026-11-29",
+      "urgente": true
+    },
+    {
       "titulo": "Pentecostalismo en Chile: historia, legado y misión",
       "fecha": "Viernes 27 de noviembre · 18:00 hrs · Templo IEPI LAN-C",
       "imagen": "afiche-pentecostalismo-2026-11-27.jpg",

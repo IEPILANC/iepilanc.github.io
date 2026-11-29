@@ -239,6 +239,13 @@
       "culto": "culto-jueves",
       "estado": "cancelada",
       "motivo": "Este jueves no hay servicio."
+    },
+    {
+      "fecha": "2026-11-29",
+      "culto": "culto-domingo",
+      "estado": "reprogramada",
+      "hora_nueva": "18:00",
+      "motivo": "Hoy el culto dominical es a las 18:00 hrs (no a las 10:30)."
     }
   ],
   "actividades": [
