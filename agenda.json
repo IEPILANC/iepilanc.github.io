@@ -125,6 +125,26 @@
       "lugar": "gimnasio-blanca-estela",
       "desde": "2026-11-13",
       "hasta": "2026-11-13"
+    },
+    {
+      "id": "culto-martes-2026-12-22",
+      "titulo": "Culto",
+      "categoria": "cultos",
+      "dia": "Martes",
+      "hora": "19:30",
+      "lugar": "templo",
+      "desde": "2026-12-22",
+      "hasta": "2026-12-22"
+    },
+    {
+      "id": "culto-martes-2026-12-29",
+      "titulo": "Culto",
+      "categoria": "cultos",
+      "dia": "Martes",
+      "hora": "19:30",
+      "lugar": "templo",
+      "desde": "2026-12-29",
+      "hasta": "2026-12-29"
     }
   ],
   "asignaciones_cultos": [
@@ -182,6 +202,83 @@
       "hora": "10:30",
       "coordinador": "Jorge Novoa",
       "predicador": "Jorge Novoa"
+    },
+    {
+      "fecha": "2026-12-03",
+      "hora": "19:30",
+      "coordinador": "Grupo Voluntarios",
+      "predicador": "Grupo Voluntarios"
+    },
+    {
+      "fecha": "2026-12-05",
+      "hora": "19:30",
+      "coordinador": "Matías Fica",
+      "predicador": "Abigail Carrasco"
+    },
+    {
+      "fecha": "2026-12-06",
+      "hora": "10:30",
+      "coordinador": "Mario Valenzuela",
+      "predicador": "Mario Valenzuela"
+    },
+    {
+      "fecha": "2026-12-10",
+      "hora": "19:30",
+      "coordinador": "Grupo de Dorcas",
+      "predicador": "Grupo de Dorcas"
+    },
+    {
+      "fecha": "2026-12-12",
+      "hora": "19:30",
+      "coordinador": "Jorge Novoa Sáez",
+      "predicador": "Hugo Leiva Santander"
+    },
+    {
+      "fecha": "2026-12-13",
+      "hora": "10:30",
+      "titulo": "Culto de Aniversario"
+    },
+    {
+      "fecha": "2026-12-17",
+      "hora": "19:30",
+      "coordinador": "Cristóbal Cubillos",
+      "predicador": "Lilian Arriagada"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "19:30",
+      "titulo": "Culto Navideño",
+      "descripcion": "Culto navideño con chocolate."
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "10:30",
+      "coordinador": "Andrés Ramírez",
+      "predicador": "Andrés Ramírez"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "19:30",
+      "coordinador": "Francisca Lepuman",
+      "predicador": "Rosa Seguel"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "19:30",
+      "coordinador": "Jordan Aguayo",
+      "predicador": "Isabel Arroyo"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "10:30",
+      "coordinador": "Pedro Contreras",
+      "predicador": "Richard Avendaño"
+    },
+    {
+      "fecha": "2026-12-29",
+      "hora": "19:30",
+      "coordinador": "Ester Grandon Salazar",
+      "predicador": "Viviana Silva"
     }
   ],
   "excepciones_cultos": [
@@ -246,6 +343,20 @@
       "estado": "reprogramada",
       "hora_nueva": "18:00",
       "motivo": "Hoy el culto dominical es a las 18:00 hrs (no a las 10:30)."
+    },
+    {
+      "fecha": "2026-12-24",
+      "culto": "culto-jueves",
+      "estado": "cancelada",
+      "titulo": "Víspera de Navidad",
+      "motivo": "Víspera de Navidad: no hay servicio."
+    },
+    {
+      "fecha": "2026-12-31",
+      "culto": "culto-jueves",
+      "estado": "cancelada",
+      "titulo": "Víspera de Año Nuevo",
+      "motivo": "Víspera de Año Nuevo: no hay servicio."
     }
   ],
   "actividades": [
