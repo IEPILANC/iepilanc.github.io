@@ -1106,3 +1106,43 @@ body.con-radio .aviso { bottom: calc(var(--alto-nav) + env(safe-area-inset-botto
 :root[data-temporada="dorcas"] .hero { box-shadow: 0 14px 32px rgba(61, 31, 92, .28), inset 0 1px 0 rgba(255, 255, 255, .06); }
 :root[data-temporada="dorcas"] .nav { box-shadow: 0 -1px 0 var(--borde), 0 -10px 30px rgba(61, 31, 92, .08); }
 :root[data-temporada="dorcas"] .barra { box-shadow: inset 0 -1px 0 rgba(197, 160, 82, .55); }
+
+/* =========================================================
+   Temporada de Navidad (rojo y verde con dorado)
+   Se activa sola del 6 de diciembre al 1 de enero (ver index.html).
+   ========================================================= */
+:root[data-temporada="navidad"] {
+  --marino: #7A1F26;
+  --marino-2: #8E2A31;
+  --marino-alto: #962C34;
+  --marino-bajo: #561218;
+  --pino: #1F4D35;
+  --pino-alto: #2A6145;
+  --pino-bajo: #143524;
+  --fondo: #F8F4EE;
+  --superficie-2: #F2EAE2;
+  --borde: #E8DDD2;
+  --borde-fuerte: #D4C3B3;
+  --acento: #7A1F26;
+  --acento-suave: #F6E7E5;
+  --sombra-2: 0 4px 16px rgba(122, 31, 38, .10);
+  --sombra-nav: 0 -1px 0 var(--borde), 0 -8px 24px rgba(122, 31, 38, .07);
+  --toque: rgba(122, 31, 38, .06);
+}
+:root[data-temporada="navidad"][data-theme="dark"] {
+  --fondo: #140A0B; --superficie: #1E1213; --superficie-2: #28191A; --borde: #3A2627; --borde-fuerte: #4E3536; --acento-suave: #2E1A1C; --acento: #D7B76C;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-temporada="navidad"]:not([data-theme="light"]) {
+    --fondo: #140A0B; --superficie: #1E1213; --superficie-2: #28191A; --borde: #3A2627; --borde-fuerte: #4E3536; --acento-suave: #2E1A1C; --acento: #D7B76C;
+  }
+}
+/* La tarjeta del próximo culto va en verde pino: así conviven el rojo y el verde */
+:root[data-temporada="navidad"] .hero {
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(197, 160, 82, .18) 0%, rgba(197, 160, 82, 0) 55%),
+    linear-gradient(160deg, var(--pino-alto) 0%, var(--pino) 50%, var(--pino-bajo) 100%);
+  box-shadow: 0 14px 32px rgba(20, 53, 36, .28), inset 0 1px 0 rgba(255, 255, 255, .06);
+}
+:root[data-temporada="navidad"] .accesos .radio-play { background: var(--pino); color: var(--dorado); }
+:root[data-temporada="navidad"] .barra { box-shadow: inset 0 -1px 0 rgba(197, 160, 82, .6); }
