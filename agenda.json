@@ -219,7 +219,8 @@
       "fecha": "2026-12-06",
       "hora": "10:30",
       "coordinador": "Mario Valenzuela",
-      "predicador": "Mario Valenzuela"
+      "predicador": "Mario Valenzuela",
+      "descripcion": "Culto para recibir a los hermanos voluntarios de sus convenciones."
     },
     {
       "fecha": "2026-12-10",
@@ -343,6 +344,13 @@
       "estado": "reprogramada",
       "hora_nueva": "18:00",
       "motivo": "Hoy el culto dominical es a las 18:00 hrs (no a las 10:30)."
+    },
+    {
+      "fecha": "2026-12-06",
+      "culto": "culto-domingo",
+      "estado": "reprogramada",
+      "hora_nueva": "18:00",
+      "motivo": "Hoy el culto dominical es a las 18:00 hrs para recibir a los hermanos voluntarios de sus convenciones."
     },
     {
       "fecha": "2026-12-24",

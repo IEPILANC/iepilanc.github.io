@@ -4,6 +4,14 @@
   "destacados": [
     {
       "titulo": "Hoy culto dominical a las 18:00 hrs",
+      "fecha": "Domingo 6 de diciembre · 18:00 hrs · Templo",
+      "texto": "Hoy el culto dominical es a las 18:00 hrs (no a las 10:30), para recibir a los hermanos voluntarios de sus convenciones. Coordina y predica el Hno. Mario Valenzuela. ¡Te esperamos!",
+      "dia": "2026-12-06",
+      "hasta": "2026-12-06",
+      "urgente": true
+    },
+    {
+      "titulo": "Hoy culto dominical a las 18:00 hrs",
       "fecha": "Domingo 29 de noviembre · 18:00 hrs · Templo",
       "texto": "Hoy el culto dominical es a las 18:00 hrs en el templo. Coordina y predica el Hno. Jorge Novoa. ¡Te esperamos!",
       "dia": "2026-11-29",
