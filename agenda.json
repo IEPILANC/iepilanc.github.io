@@ -289,6 +289,13 @@
       "motivo": "Suspendido por las adversas condiciones climáticas. Cuidemos nuestra seguridad y la de nuestras familias."
     },
     {
+      "fecha": "2026-12-13",
+      "culto": "culto-domingo",
+      "estado": "reprogramada",
+      "hora_nueva": "18:00",
+      "motivo": "Hoy el Culto de Aniversario es a las 18:00 hrs."
+    },
+    {
       "fecha": "2026-10-29",
       "culto": "culto-jueves",
       "estado": "publicada",
