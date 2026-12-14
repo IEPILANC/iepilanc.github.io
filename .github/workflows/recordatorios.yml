@@ -23,6 +23,10 @@ on:
         description: 'Aviso especial: página que abre al tocarlo (opcional)'
         type: string
         default: ''
+      horas:
+        description: 'Aviso especial: horas de hoy para enviarlo, ej. 09:00,18:00 (vacío = ahora)'
+        type: string
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -42,4 +46,5 @@ jobs:
           AVISO_TITULO: ${{ inputs.titulo }}
           AVISO_TEXTO: ${{ inputs.texto }}
           AVISO_ENLACE: ${{ inputs.enlace }}
+          AVISO_HORAS: ${{ inputs.horas }}
         run: node herramientas/recordatorios.mjs enviar

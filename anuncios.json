@@ -3,6 +3,15 @@
   "mapa": "Corral 8021 Lan-C",
   "destacados": [
     {
+      "titulo": "Video Aniversario IEPI LAN-C 2026",
+      "fecha": "Domingo 13 de diciembre · Culto de Aniversario",
+      "imagen": "video-aniversario-2026.jpg",
+      "video": "video-aniversario-2026.mp4",
+      "texto": "Un recorrido por la historia de nuestra iglesia: fotos antiguas, hermanos y momentos que el Señor nos ha permitido vivir. ¡Toca para verlo!",
+      "dia": "2026-12-14",
+      "hasta": "2026-12-20"
+    },
+    {
       "titulo": "Hoy culto dominical a las 18:00 hrs",
       "fecha": "Domingo 6 de diciembre · 18:00 hrs · Templo",
       "texto": "Hoy el culto dominical es a las 18:00 hrs (no a las 10:30), para recibir a los hermanos voluntarios de sus convenciones. Coordina y predica el Hno. Mario Valenzuela. ¡Te esperamos!",
