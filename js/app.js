@@ -74,7 +74,7 @@
     var root = document.documentElement;
     if (t === 'light' || t === 'dark') root.dataset.theme = t; else delete root.dataset.theme;
     var oscuro = t === 'dark' || (t !== 'light' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
-    var TC = { dorcas: ['#3D1F5C', '#140C1F'], navidad: ['#7A1F26', '#1A0B0D'] }[root.dataset.temporada];
+    var TC = { dorcas: ['#3D1F5C', '#140C1F'], navidad: ['#7A1F26', '#1A0B0D'], calido: ['#A84E32', '#1A1410'] }[root.dataset.temporada];
     if (metaColor) metaColor.content = oscuro ? (TC ? TC[1] : '#0B1220') : (TC ? TC[0] : '#17294B');
     $('temaIco').innerHTML = ICONOS[t === 'dark' ? 'luna' : t === 'light' ? 'sol' : 'auto'];
     temaBtn.setAttribute('aria-label', 'Apariencia: ' + NOMBRE_TEMA[t]);

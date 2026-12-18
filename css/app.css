@@ -1176,3 +1176,100 @@ body.con-radio .aviso { bottom: calc(var(--alto-nav) + env(safe-area-inset-botto
 .nieve-btn[aria-pressed="true"] { color: #fff; }
 .nieve-btn[aria-pressed="false"] { opacity: .6; }
 @media (prefers-reduced-motion: reduce) { .guirnalda i { animation: none; } }
+
+/* =========================================================
+   Estilo "Cálido y cercano" (crema, terracota, ocre y salvia)
+   Activo desde el 18 de diciembre de 2026 (ver index.html).
+   Para volver al marino y dorado: borra su línea en TEMP o abre la app con ?color=normal.
+   ========================================================= */
+:root[data-temporada="calido"] {
+  --marino: #A84E32;
+  --marino-2: #B85A3C;
+  --marino-alto: #C2633F;
+  --marino-bajo: #7E3722;
+  --grafito: #2E211A;
+  --dorado: #E0A64A;
+  --dorado-claro: #F6DDA9;
+  --dorado-texto: #8C5A12;
+  --salvia: #6F8A5E;
+  --salvia-suave: #E6EDDD;
+  --fondo: #F7EFE4;
+  --superficie: #FFFAF3;
+  --superficie-2: #F2E6D5;
+  --texto: #34261D;
+  --texto-2: #6B5444;
+  --texto-3: #8A7360;
+  --borde: #EADBC6;
+  --borde-fuerte: #D8C2A4;
+  --acento: #A84E32;
+  --acento-suave: #F7E3D8;
+  --dorado-suave: #F9EBCF;
+  --f-ui: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --r-sm: 12px; --r-md: 16px; --r-lg: 20px; --r-xl: 24px; --r-portada: 26px;
+  --sombra-1: 0 1px 2px rgba(90, 50, 25, .06), 0 2px 6px rgba(90, 50, 25, .04);
+  --sombra-2: 0 8px 22px rgba(120, 60, 30, .12);
+  --sombra-nav: 0 -1px 0 var(--borde), 0 -10px 26px rgba(120, 60, 30, .08);
+  --toque: rgba(168, 78, 50, .07);
+  --nav-activo-bg: var(--marino);
+  --nav-activo-ic: #FFF4E6;
+  --nav-activo-tx: var(--marino);
+}
+:root[data-temporada="calido"][data-theme="dark"] {
+  --fondo: #1A1410; --superficie: #241C16; --superficie-2: #2F251D; --borde: #3D3026; --borde-fuerte: #54432F;
+  --acento-suave: #3A2419; --acento: #E59A72; --salvia-suave: #26301F; --dorado-suave: #33281A;
+  --nav-activo-bg: var(--acento-suave); --nav-activo-ic: #E59A72; --nav-activo-tx: #E59A72; --texto: #F3EAE0; --texto-2: #D2C3B4; --texto-3: #A8978A; --dorado-texto: #E8B868; --grafito: #111827; --sombra-1: 0 1px 2px rgba(0,0,0,.35); --sombra-2: 0 6px 20px rgba(0,0,0,.35);
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-temporada="calido"]:not([data-theme="light"]) {
+    --fondo: #1A1410; --superficie: #241C16; --superficie-2: #2F251D; --borde: #3D3026; --borde-fuerte: #54432F;
+    --acento-suave: #3A2419; --acento: #E59A72; --salvia-suave: #26301F; --dorado-suave: #33281A;
+    --nav-activo-bg: var(--acento-suave); --nav-activo-ic: #E59A72; --nav-activo-tx: #E59A72; --texto: #F3EAE0; --texto-2: #D2C3B4; --texto-3: #A8978A; --dorado-texto: #E8B868; --grafito: #111827; --sombra-1: 0 1px 2px rgba(0,0,0,.35); --sombra-2: 0 6px 20px rgba(0,0,0,.35);
+  }
+}
+/* Cabecera terracota con un brillo cálido */
+:root[data-temporada="calido"] .barra {
+  background: radial-gradient(90% 140% at 100% 0%, rgba(246, 221, 169, .22) 0%, rgba(246, 221, 169, 0) 60%), linear-gradient(180deg, var(--marino-alto) 0%, var(--marino) 100%);
+  border-radius: 0 0 26px 26px;
+  box-shadow: 0 6px 18px rgba(126, 55, 34, .18);
+}
+:root[data-temporada="calido"] .barra-logo { border-radius: 50%; background: linear-gradient(145deg, #FFF4E6, #F6DDA9); }
+:root[data-temporada="calido"] .barra .barra-logo img { border-radius: 50%; }
+/* Saludo */
+:root[data-temporada="calido"] .saludo .kicker { color: var(--marino); }
+:root[data-temporada="calido"] .saludo .kicker::before { width: 10px; height: 10px; border-radius: 50%; background: var(--dorado); box-shadow: 14px 0 0 var(--salvia); margin-right: 14px; }
+:root[data-temporada="calido"] .saludo h1 { color: var(--texto); }
+/* Próximo culto: terracota con un sol suave */
+:root[data-temporada="calido"] .hero {
+  background:
+    radial-gradient(70% 60% at 100% 0%, rgba(246, 221, 169, .35) 0%, rgba(246, 221, 169, 0) 70%),
+    linear-gradient(155deg, var(--marino-alto) 0%, var(--marino) 55%, var(--marino-bajo) 100%);
+  border: 0;
+  box-shadow: 0 16px 34px rgba(126, 55, 34, .26);
+}
+:root[data-temporada="calido"] .hero::before { display: none; }
+:root[data-temporada="calido"] .hero-medalla { border-radius: 20px; border: 0; background: #FFF4E6; }
+:root[data-temporada="calido"] .hero-medalla small { color: var(--marino); }
+:root[data-temporada="calido"] .hero-medalla b { color: var(--marino-bajo); }
+:root[data-temporada="calido"] .hero-cuando { border-color: rgba(255, 244, 230, .55); color: #FFF4E6; }
+:root[data-temporada="calido"] .hero-datos .ic { color: var(--dorado-claro); }
+:root[data-temporada="calido"] .hero .btn-oro { background: #FFF4E6; color: var(--marino-bajo); box-shadow: 0 6px 16px rgba(60, 20, 10, .22); }
+:root[data-temporada="calido"] .hero .btn-sec { border-color: rgba(255, 244, 230, .45); }
+:root[data-temporada="calido"] .hero-acciones .btn { border-radius: var(--r-pill); }
+@media (hover: hover) { :root[data-temporada="calido"] .hero .btn-oro:hover { background: #FFFFFF; } }
+/* Tarjetas: bordes suaves y sombra cálida */
+:root[data-temporada="calido"] .tarjeta { border-color: var(--borde); box-shadow: var(--sombra-1); }
+:root[data-temporada="calido"] .btn { border-radius: var(--r-pill); }
+/* Íconos de colores en los accesos */
+:root[data-temporada="calido"] .acceso-ic { border-radius: 50%; background: var(--acento-suave); color: var(--marino); }
+:root[data-temporada="calido"] .accesos .acceso-ic { border-radius: 50%; }
+:root[data-temporada="calido"] .acceso-agenda .acceso-ic { background: var(--salvia-suave); color: var(--salvia); }
+:root[data-temporada="calido"] .acceso-chat .acceso-ic { background: var(--dorado-suave); color: var(--dorado-texto); }
+:root[data-temporada="calido"] .accesos .radio-tarjeta { background: linear-gradient(160deg, var(--acento-suave) 0%, var(--superficie) 100%); border-color: rgba(168, 78, 50, .22); }
+:root[data-temporada="calido"] .accesos .radio-play { background: var(--marino); color: #FFF4E6; box-shadow: 0 4px 12px rgba(126, 55, 34, .28); }
+@media (hover: hover) { :root[data-temporada="calido"] .accesos .acceso:hover .acceso-flecha { background: var(--marino); color: #FFF4E6; } }
+:root[data-temporada="calido"][data-theme="dark"] .acceso-agenda .acceso-ic { color: #A9C496; }
+:root[data-temporada="calido"][data-theme="dark"] .acceso-chat .acceso-ic { color: var(--dorado); }
+:root[data-temporada="calido"][data-theme="dark"] .acceso-ic { color: #E59A72; }
+/* Navegación inferior */
+:root[data-temporada="calido"] .nav button[aria-selected="true"] .nav-ico { box-shadow: 0 4px 10px rgba(126, 55, 34, .22); }
+:root[data-temporada="calido"] .radio-tarjeta .acceso-ic { background: var(--superficie); box-shadow: inset 0 0 0 1px var(--borde); }
