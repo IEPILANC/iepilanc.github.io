@@ -432,6 +432,10 @@
       $('planBarra').style.width = (n / total * 100) + '%';
       $('planCuenta').textContent = n + ' de ' + total;
       $('planMensaje').textContent = n === total ? '¡Terminaste el plan! Gloria a Dios.' : '';
+      var cod = p.libro, prox = 0;
+      for (var j = 1; j <= total; j++) if (!leidos[j]) { prox = j; break; }
+      var leer = $('planLeer');
+      if (leer) { leer.hidden = !cod || !prox; if (cod && prox) { leer.href = 'biblia/#' + encodeURIComponent(cod + ' ' + prox); leer.textContent = 'Leer ' + (p.libro || '') + ' ' + prox; } }
       $('planDias').querySelectorAll('input').forEach(function (c) {
         c.onchange = function () { D.plan.marcar(+c.dataset.dia, c.checked); render(); avisar((c.checked ? 'Día ' : 'Día ') + c.dataset.dia + (c.checked ? ' marcado como leído' : ' desmarcado')); var x = $('planDias').querySelector('[data-dia="' + c.dataset.dia + '"]'); if (x) x.focus(); };
       });

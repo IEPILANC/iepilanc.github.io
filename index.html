@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/app.css?v=35">
+<link rel="stylesheet" href="css/app.css?v=36">
 </head>
 <body>
 
@@ -77,6 +77,11 @@
         </span>
         <span class="acceso-txt"><b>Radio en vivo</b><span class="muted" id="radioNombre"></span></span>
       </div>
+      <a class="acceso acceso-chat acceso-biblia tarjeta" id="bibliaAcceso" href="biblia/">
+        <span class="acceso-ic"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></span>
+        <span class="acceso-txt"><b>Santa Biblia</b><span class="muted">Reina-Valera 1909: lee, busca y comparte versículos</span></span>
+        <span class="acceso-flecha" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span>
+      </a>
       <a class="acceso acceso-chat tarjeta" id="chatAcceso" href="chat/" hidden>
         <span class="acceso-ic"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg></span>
         <span class="acceso-txt"><b>Chat de la iglesia</b><span class="muted">Conversa con los hermanos: General, Oración y grupos</span></span>
@@ -139,6 +144,11 @@
       <h1 id="tEstudio">Estudio bíblico</h1>
       <p class="lead">Estudios de la congregación, series para comenzar y plan de lectura.</p>
     </header>
+    <a class="acceso acceso-biblia tarjeta biblia-estudio" href="biblia/">
+      <span class="acceso-ic"><svg class="ic ic-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></span>
+      <span class="acceso-txt"><b>Abrir la Biblia</b><span class="muted">Reina-Valera 1909 completa, también sin señal</span></span>
+      <span class="acceso-flecha" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg></span>
+    </a>
     <div class="estudios" id="estudiosLista"><div class="skel" style="aspect-ratio:16/9"></div></div>
     <section class="bloque" id="anterioresEstudiosBox" hidden aria-labelledby="tEstAnt">
       <h2 id="tEstAnt">Más estudios</h2>
@@ -157,6 +167,7 @@
         <div class="dias" id="planDias"></div>
         <div class="plan-pie">
           <span class="muted" id="planMensaje" aria-live="polite"></span>
+          <a class="btn" id="planLeer" href="biblia/" hidden>Leer el capítulo</a>
           <button class="btn btn-sec" type="button" id="planReiniciar">Reiniciar plan</button>
         </div>
       </div>
@@ -393,7 +404,7 @@
 <script data-goatcounter="https://iepilanc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="js/datos.js?v=33"></script>
 <script src="js/agenda-datos.js?v=33"></script>
-<script src="js/app.js?v=35"></script>
+<script src="js/app.js?v=36"></script>
 <script src="js/agenda.js?v=33"></script>
 <script src="js/registro.js?v=33"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>

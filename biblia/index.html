@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Santa Biblia · IEPI LAN-C</title>
+<meta name="theme-color" content="#17294B">
+<script>try{var n=Date.now(),r=document.documentElement;if(n>=Date.parse("2026-12-18T00:00:00-03:00")&&!/[?&]color=normal/.test(location.search)){r.dataset.temporada="calido";document.querySelector('meta[name="theme-color"]').content="#A84E32";}var t=localStorage.getItem('tema');if(t==='light'||t==='dark')r.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../icono-192.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" media="print" onload="this.media='all'">
+<style>
+  :root { --marino:#17294B; --marino-alto:#1E3563; --marino-bajo:#111F3A; --grafito:#111827; --dorado:#C5A052; --dorado-claro:#E4CB8E; --dorado-texto:#8A6A24; --dorado-suave:#F4ECD9; --fondo:#F5F3EE; --sup:#FFFFFF; --sup2:#EFECE4; --texto:#111827; --texto2:#4B5563; --texto3:#6B7280; --borde:#E3DFD5; --acento:#17294B; --acento-suave:#E6EAF2; --sobre:#FFFFFF; --resalte:#FBF1D6; --f-ui:Inter,system-ui,sans-serif; --r:16px; color-scheme: light; }
+  :root[data-temporada="calido"] { --marino:#A84E32; --marino-alto:#C2633F; --marino-bajo:#7E3722; --dorado:#E0A64A; --dorado-claro:#F6DDA9; --dorado-texto:#8C5A12; --dorado-suave:#F9EBCF; --fondo:#F7EFE4; --sup:#FFFAF3; --sup2:#F2E6D5; --texto:#34261D; --texto2:#6B5444; --texto3:#8A7360; --borde:#EADBC6; --acento:#A84E32; --acento-suave:#F7E3D8; --resalte:#FBE7C4; --f-ui:Nunito,system-ui,sans-serif; --r:20px; }
+  :root[data-theme="dark"] { --fondo:#0B1220; --sup:#121C31; --sup2:#18243D; --texto:#EEF1F6; --texto2:#C3CAD6; --texto3:#98A2B3; --borde:#26344F; --dorado-texto:#D7B76C; --dorado-suave:#2B2618; --acento:#D7B76C; --acento-suave:#1C2A47; --sobre:#111827; --resalte:#3A3220; color-scheme: dark; }
+  :root[data-temporada="calido"][data-theme="dark"] { --fondo:#1A1410; --sup:#241C16; --sup2:#2F251D; --texto:#F3EAE0; --texto2:#D2C3B4; --texto3:#A8978A; --borde:#3D3026; --dorado-texto:#E8B868; --dorado-suave:#33281A; --acento:#E59A72; --acento-suave:#3A2419; --resalte:#4A3420; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --fondo:#0B1220; --sup:#121C31; --sup2:#18243D; --texto:#EEF1F6; --texto2:#C3CAD6; --texto3:#98A2B3; --borde:#26344F; --dorado-texto:#D7B76C; --dorado-suave:#2B2618; --acento:#D7B76C; --acento-suave:#1C2A47; --sobre:#111827; --resalte:#3A3220; color-scheme: dark; }
+    :root[data-temporada="calido"]:not([data-theme="light"]) { --fondo:#1A1410; --sup:#241C16; --sup2:#2F251D; --texto:#F3EAE0; --texto2:#D2C3B4; --texto3:#A8978A; --borde:#3D3026; --dorado-texto:#E8B868; --dorado-suave:#33281A; --acento:#E59A72; --acento-suave:#3A2419; --resalte:#4A3420; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; min-height: 100vh; background: var(--fondo); color: var(--texto); font-family: var(--f-ui); }
+  [hidden] { display: none !important; }
+  button, input { font: inherit; color: inherit; }
+  button { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .ic { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  .cab { position: sticky; top: 0; z-index: 10; color: #fff; padding: calc(env(safe-area-inset-top,0px) + 8px) 10px 10px; background: linear-gradient(180deg, var(--marino-alto), var(--marino)); box-shadow: 0 4px 14px rgba(0,0,0,.14); }
+  :root[data-temporada="calido"] .cab { border-radius: 0 0 22px 22px; }
+  .cab-fila { max-width: 720px; margin: 0 auto; display: flex; align-items: center; gap: 6px; }
+  .cab-btn { width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: #fff; display: grid; place-items: center; text-decoration: none; }
+  .cab-btn:active, .cab-btn[aria-expanded="true"] { background: rgba(255,255,255,.16); }
+  .cab-txt { flex: 1; min-width: 0; }
+  .cab-txt b { display: block; font-family: Lora, Georgia, serif; font-size: 1.15rem; font-weight: 600; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cab-txt small { display: block; font-size: .78rem; color: rgba(255,255,255,.78); }
+  .ref-btn { display: inline-flex; align-items: center; gap: 4px; padding: 0; border: 0; background: none; color: #fff; text-align: left; max-width: 100%; }
+  .ref-btn .ic { width: 18px; height: 18px; opacity: .8; }
+  .letra-btn { display: inline-flex; align-items: baseline; justify-content: center; font-family: Lora, Georgia, serif; font-weight: 600; font-size: 18px; }
+  .letra-btn:disabled { opacity: .4; }
+  .letra-btn small { font-size: 13px; }
+
+  .buscador { max-width: 720px; margin: 10px auto 0; display: flex; align-items: center; gap: 8px; padding: 0 12px; height: 46px; border-radius: 999px; background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.22); }
+  .buscador input { flex: 1; min-width: 0; border: 0; background: transparent; color: #fff; outline: none; font-size: 1rem; }
+  .buscador input::placeholder { color: rgba(255,255,255,.7); }
+
+  main { max-width: 720px; margin: 0 auto; padding: 16px 16px calc(env(safe-area-inset-bottom,0px) + 110px); }
+  .tarjeta { background: var(--sup); border: 1px solid var(--borde); border-radius: var(--r); }
+  .seguir { width: 100%; display: flex; align-items: center; gap: 14px; padding: 14px 16px; text-align: left; color: var(--texto); }
+  .seguir .ic-c { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--acento-suave); color: var(--acento); flex: none; }
+  .seguir small { display: block; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--texto3); }
+  .seguir b { display: block; font-family: Lora, Georgia, serif; font-size: 1.15rem; font-weight: 600; margin-top: 2px; }
+  .seguir .flecha { margin-left: auto; color: var(--texto3); }
+
+  .pestanas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 4px; margin: 18px 0 14px; border-radius: 999px; background: var(--sup2); }
+  .pestanas button { min-height: 42px; border: 0; border-radius: 999px; background: transparent; color: var(--texto2); font-weight: 700; font-size: .95rem; }
+  .pestanas button[aria-selected="true"] { background: var(--sup); color: var(--acento); box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  .libros { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  @media (min-width: 560px) { .libros { grid-template-columns: 1fr 1fr 1fr; } }
+  .libro { min-height: 52px; padding: 8px 12px; display: flex; align-items: center; justify-content: space-between; gap: 6px; text-align: left; border-radius: 14px; border: 1px solid var(--borde); background: var(--sup); color: var(--texto); font-weight: 600; font-size: .98rem; }
+  .libro small { color: var(--texto3); font-weight: 500; font-size: .74rem; flex: none; }
+  @media (max-width: 400px) { .libro { font-size: .93rem; padding: 8px 10px; } }
+  .libro[aria-expanded="true"] { border-color: var(--acento); background: var(--acento-suave); color: var(--acento); }
+  .caps { grid-column: 1 / -1; padding: 12px; margin: 2px 0 6px; border-radius: 16px; background: var(--sup); border: 1px solid var(--borde); }
+  .caps p { margin: 0 0 10px; font-size: .85rem; color: var(--texto3); }
+  .caps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: 6px; }
+  .cap { height: 46px; border-radius: 12px; border: 1px solid var(--borde); background: var(--fondo); color: var(--texto); font-weight: 700; font-variant-numeric: tabular-nums; text-decoration: none; display: grid; place-items: center; }
+  .cap.actual { background: var(--acento); border-color: var(--acento); color: var(--sobre); }
+  :root[data-temporada="calido"] .cap.actual { color: #FFF4E6; }
+
+  .lectura h1 { margin: 6px 0 2px; font-family: Lora, Georgia, serif; font-weight: 600; font-size: 1.75em; line-height: 1.2; }
+  .lectura .sub { margin: 0 0 18px; color: var(--texto3); font-size: .85rem; }
+  .texto { font-family: Lora, Georgia, serif; font-size: calc(1.125rem * var(--tam, 1)); line-height: 1.75; }
+  .texto p { margin: 0; }
+  .v { border-radius: 6px; padding: 1px 2px; margin: 0 -2px; transition: background .2s; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .v sup { font-family: var(--f-ui); font-size: .62em; font-weight: 700; color: var(--dorado-texto); margin-right: 3px; vertical-align: .45em; line-height: 0; }
+  .v.sel { background: var(--resalte); box-shadow: 0 2px 0 var(--dorado); }
+  .v.marca { background: var(--resalte); }
+  .cap-nav { display: flex; gap: 10px; margin-top: 28px; }
+  .cap-nav a { flex: 1; min-height: 52px; display: flex; align-items: center; justify-content: center; gap: 6px; border-radius: 999px; border: 1px solid var(--borde); background: var(--sup); color: var(--texto); text-decoration: none; font-weight: 700; padding: 0 12px; text-align: center; }
+  .cap-nav a.sig { background: var(--acento); border-color: var(--acento); color: var(--sobre); }
+  :root[data-temporada="calido"] .cap-nav a.sig { color: #FFF4E6; }
+  :root[data-temporada="calido"][data-theme="dark"] .cap-nav a.sig, :root[data-temporada="calido"][data-theme="dark"] .cap.actual { color: #2A160C; }
+  @media (prefers-color-scheme: dark) { :root[data-temporada="calido"]:not([data-theme="light"]) .cap-nav a.sig, :root[data-temporada="calido"]:not([data-theme="light"]) .cap.actual { color: #2A160C; } }
+  .cap-nav a[aria-disabled="true"] { visibility: hidden; }
+
+  .acciones { position: fixed; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom,0px) + 14px); z-index: 20; max-width: 520px; margin: 0 auto; padding: 8px; display: flex; align-items: center; gap: 6px; border-radius: 999px; background: var(--grafito); color: #fff; box-shadow: 0 10px 28px rgba(0,0,0,.3); }
+  :root[data-temporada="calido"] .acciones { background: #3A2418; }
+  .acciones .ref { flex: 1; min-width: 0; padding-left: 10px; font-weight: 700; font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .acciones button { min-height: 42px; padding: 0 14px; border: 0; border-radius: 999px; background: rgba(255,255,255,.12); color: #fff; font-weight: 700; font-size: .88rem; display: inline-flex; align-items: center; gap: 6px; }
+  .acciones button.x { width: 42px; padding: 0; justify-content: center; background: transparent; }
+  .acciones .ic { width: 18px; height: 18px; }
+  .acciones .ref { min-width: 92px; }
+  @media (max-width: 430px) { .acciones button .txt { display: none; } .acciones button { width: 44px; padding: 0; justify-content: center; } }
+
+  .resultados { display: grid; gap: 8px; }
+  .res { display: block; padding: 12px 14px; border-radius: 14px; background: var(--sup); border: 1px solid var(--borde); color: var(--texto); text-decoration: none; }
+  .res b { display: block; font-size: .82rem; color: var(--acento); margin-bottom: 3px; }
+  .res span { font-family: Lora, Georgia, serif; font-size: 1rem; line-height: 1.55; }
+  .res mark { background: var(--resalte); color: inherit; border-radius: 3px; padding: 0 1px; }
+  .nota { color: var(--texto3); font-size: .9rem; margin: 6px 2px 14px; }
+  .cargando { padding: 30px 0; text-align: center; color: var(--texto3); }
+  .pie { margin-top: 26px; font-size: .78rem; color: var(--texto3); text-align: center; line-height: 1.5; }
+  .toast { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom,0px) + 84px); transform: translateX(-50%); z-index: 30; padding: 10px 16px; border-radius: 12px; background: var(--grafito); color: #fff; font-size: .9rem; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+  @media (prefers-reduced-motion: no-preference) { .v.marca { animation: brillo 2.4s ease-out forwards; } @keyframes brillo { 0%,60% { background: var(--resalte); } 100% { background: transparent; } } }
+</style>
+</head>
+<body>
+<header class="cab">
+  <div class="cab-fila">
+    <a class="cab-btn" id="volver" href="../" aria-label="Volver a la app"><svg class="ic" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg></a>
+    <div class="cab-txt">
+      <button class="ref-btn" type="button" id="refBtn" aria-label="Elegir libro y capítulo"><b id="cabTitulo">Santa Biblia</b><svg class="ic" id="refFlecha" viewBox="0 0 24 24" hidden><path d="m6 9 6 6 6-6"/></svg></button>
+      <small>Reina-Valera 1909</small>
+    </div>
+    <button class="cab-btn letra-btn" type="button" id="menosBtn" aria-label="Letra más pequeña">A<small>−</small></button>
+    <button class="cab-btn letra-btn" type="button" id="masBtn" aria-label="Letra más grande">A<small>+</small></button>
+    <button class="cab-btn" type="button" id="buscarBtn" aria-label="Buscar en la Biblia" aria-expanded="false"><svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  </div>
+  <form class="buscador" id="buscador" hidden role="search">
+    <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <label class="solo-lector" for="q">Buscar palabra o cita</label>
+    <input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Palabra o cita (ej. Juan 3:16)">
+  </form>
+</header>
+
+<main id="main" tabindex="-1">
+  <div id="vistaIndice">
+    <button class="tarjeta seguir" type="button" id="seguir" hidden>
+      <span class="ic-c"><svg class="ic" viewBox="0 0 24 24"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg></span>
+      <span><small>Seguir leyendo</small><b id="seguirRef"></b></span>
+      <svg class="ic flecha" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+    <div class="pestanas" role="tablist" aria-label="Testamento">
+      <button type="button" role="tab" id="tabAT" aria-selected="true">Antiguo Testamento</button>
+      <button type="button" role="tab" id="tabNT" aria-selected="false">Nuevo Testamento</button>
+    </div>
+    <div class="libros" id="libros" role="tabpanel"><div class="cargando">Cargando…</div></div>
+    <p class="pie">Santa Biblia Reina-Valera 1909 (dominio público), con la ortografía actualizada.<br>Las palabras entre [corchetes] fueron añadidas por los traductores.</p>
+  </div>
+
+  <article class="lectura" id="vistaLectura" hidden>
+    <h1 id="capTitulo"></h1>
+    <p class="sub">Toca un versículo para copiarlo o compartirlo.</p>
+    <div class="texto" id="texto"></div>
+    <nav class="cap-nav" aria-label="Capítulos">
+      <a id="ant" href="#"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg><span></span></a>
+      <a id="sig" class="sig" href="#"><span></span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+    </nav>
+  </article>
+
+  <section id="vistaBusqueda" hidden aria-live="polite">
+    <p class="nota" id="busNota"></p>
+    <div class="resultados" id="resultados"></div>
+  </section>
+</main>
+
+<div class="acciones" id="acciones" hidden>
+  <span class="ref" id="accRef"></span>
+  <button type="button" id="copiar" aria-label="Copiar"><svg class="ic" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span class="txt">Copiar</span></button>
+  <button type="button" id="compartir" aria-label="Compartir"><svg class="ic" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span class="txt">Compartir</span></button>
+  <button type="button" class="x" id="cerrarSel" aria-label="Quitar selección"><svg class="ic" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="biblia.js?v=1"></script>
+</body>
+</html>
