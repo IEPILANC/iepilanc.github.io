@@ -10,7 +10,7 @@ export const FUENTES = [
   { url: 'https://protestantedigital.com/rss/internacional', nombre: 'Protestante Digital' }
 ];
 const MAX = 12, DIAS = 10;
-export const FILTRO = /sexual|sexo|abuso|abusos|violaci|pederast|pornogr|aborto|eutanasia|suicid|asesin|homicid|tortur|decapit|masacre|matanza|violencia|lgtb|lgbt|trans\b|embrion|prostituc|droga/i;
+export const FILTRO = /sexual|sexo|abuso|abusos|violaci|pederast|pornogr|aborto|eutanasia|suicid|asesin|homicid|tortur|decapit|masacre|matanza|violencia|lgtb|lgbt|trans\b|embrion|prostituc|droga|explosi|atentado|terroris/i;
 
 function limpiar(s) {
   return String(s || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/<[^>]+>/g, ' ')
