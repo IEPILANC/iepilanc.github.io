@@ -93,5 +93,42 @@ service cloud.firestore {
         && texto(request.resource.data.texto, 500);
       allow read, delete: if admin();
     }
+
+    // Pedidos de oración enviados desde la app (sección Oración).
+    // Solo los leen los administradores y quien la envió.
+    match /peticiones/{id} {
+      allow create: if autenticado() && !bloqueado()
+        && request.resource.data.keys().hasOnly(['uid', 'nombre', 'texto', 'modo', 'estado', 'creado'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.nombre is string && request.resource.data.nombre.size() <= 60
+        && texto(request.resource.data.texto, 600)
+        && request.resource.data.modo in ['nombre', 'anonimo', 'privada']
+        && request.resource.data.estado == 'pendiente'
+        && request.resource.data.creado == request.time;
+      allow read: if admin() || (autenticado() && resource.data.uid == request.auth.uid);
+      allow update: if admin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['estado', 'revisado'])
+        && request.resource.data.estado in ['publicada', 'archivada']
+        && (request.resource.data.estado != 'publicada' || resource.data.modo != 'privada');
+      allow delete: if admin() || (autenticado() && resource.data.uid == request.auth.uid);
+    }
+
+    // Pedidos publicados: solo lo que el administrador aprobó mostrar.
+    match /oracion_publica/{id} {
+      allow read: if autenticado();
+      allow create: if admin()
+        && request.resource.data.keys().hasOnly(['nombre', 'texto', 'creado', 'orando'])
+        && request.resource.data.nombre is string && request.resource.data.nombre.size() <= 60
+        && texto(request.resource.data.texto, 600)
+        && request.resource.data.creado == request.time
+        && request.resource.data.orando == 0;
+      // «Estoy orando»: cualquiera suma 1; el administrador puede corregir el texto.
+      allow update: if (autenticado() && !bloqueado()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['orando'])
+          && request.resource.data.orando == resource.data.get('orando', 0) + 1)
+        || (admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['texto', 'nombre'])
+          && texto(request.resource.data.texto, 600));
+      allow delete: if admin();
+    }
   }
 }

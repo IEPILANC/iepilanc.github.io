@@ -506,19 +506,15 @@
       $('versiculo').innerHTML = '<p class="kicker">Versículo del día</p><blockquote>«Orad sin cesar.»</blockquote><figcaption>1 Tesalonicenses 5:17 · RVR1960</figcaption>';
     });
   }
-  (function formulario() {
-    var t = $('petTexto'), err = $('petError'), ok = $('petOk');
-    t.addEventListener('input', function () { err.hidden = true; t.removeAttribute('aria-invalid'); ok.hidden = true; });
-    $('formPeticion').addEventListener('submit', function (e) {
-      e.preventDefault();
-      var texto = t.value.trim();
-      if (!texto) { err.hidden = false; t.setAttribute('aria-invalid', 'true'); t.focus(); return; }
-      var url = D.enlacePeticion(numeroPeticiones, $('petNombre').value.trim(), texto, $('petConf').checked);
-      var w = window.open(url, '_blank');
-      if (w) { try { w.opener = null; } catch (er) { /* sin acceso */ } } else { location.href = url; }
-      ok.hidden = false;
-    });
-  })();
+  /* Envío por WhatsApp (alternativa). El envío normal lo hace js/pedidos.js */
+  $('petWsp').addEventListener('click', function () {
+    var t = $('petTexto'), texto = t.value.trim();
+    if (!texto) { $('petError').hidden = false; t.setAttribute('aria-invalid', 'true'); t.focus(); return; }
+    var modo = (document.querySelector('input[name="petModo"]:checked') || {}).value;
+    var url = D.enlacePeticion(numeroPeticiones, $('petNombre').value.trim(), texto, modo === 'privada');
+    var w = window.open(url, '_blank');
+    if (w) { try { w.opener = null; } catch (er) { /* sin acceso */ } } else { location.href = url; }
+  });
 
   /* =========================================================
      CANCIONERO
@@ -669,7 +665,7 @@
   }
 
   /* ---------- Utilidades compartidas con la agenda ---------- */
-  window.App = { contarVisita: contarVisita, $: $, esc: esc, ic: ic, ICONOS: ICONOS, CHIP_NUEVO: CHIP_NUEVO, avisar: avisar, abrirCapa: abrirCapa, pedirCierre: pedirCierre,
+  window.App = { contarVisita: contarVisita, marcarPestana: marcarPestana, $: $, esc: esc, ic: ic, ICONOS: ICONOS, CHIP_NUEVO: CHIP_NUEVO, avisar: avisar, abrirCapa: abrirCapa, pedirCierre: pedirCierre,
     abrirVisor: abrirVisor, img: img, estadoVacio: estadoVacio, estadoError: estadoError, enlaceMapa: enlaceMapa, marcarPestana: marcarPestana };
 
   /* ---------- Inicio de la app ---------- */

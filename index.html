@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/app.css?v=38">
+<link rel="stylesheet" href="css/app.css?v=39">
 </head>
 <body>
 
@@ -203,32 +203,53 @@
       <h2 id="tMotivos">Motivos de oración</h2>
       <div id="motivos"><div class="skel" style="height:140px"></div></div>
     </section>
+    <section class="bloque" id="pedidosBox" hidden aria-labelledby="tPedidos">
+      <div class="bloque-cab"><h2 id="tPedidos">Pedidos de los hermanos</h2></div>
+      <p class="muted pedidos-intro">Peticiones que los hermanos enviaron desde la app. Toca «Estoy orando» para acompañarlos.</p>
+      <ul class="pedidos" id="pedidos"></ul>
+    </section>
+
+    <section class="bloque" id="adminPedidosBox" hidden aria-labelledby="tAdminPed">
+      <div class="tarjeta admin-pedidos">
+        <div class="bloque-cab"><h2 id="tAdminPed">Peticiones recibidas</h2><span class="chip-admin">Solo administradores</span></div>
+        <p class="muted">Revisa cada petición. Las privadas nunca se publican.</p>
+        <div id="adminPendientes"></div>
+        <details class="admin-publicadas"><summary>Publicadas en la app</summary><div id="adminPublicadas"></div></details>
+      </div>
+    </section>
+
     <section class="bloque" aria-labelledby="tPeticion">
       <div class="tarjeta peticion">
         <h2 id="tPeticion">Enviar una petición</h2>
         <p class="privacidad">
           <svg class="ic ic-sm" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          <span>Tu petición se envía en privado por WhatsApp a la persona encargada. No se publica en la app ni se guarda en este teléfono.</span>
+          <span>Tu petición llega a los encargados de la iglesia. Ellos la revisan antes de publicarla, y nada se publica sin tu permiso.</span>
         </p>
         <form id="formPeticion" novalidate>
           <div class="campo">
             <label for="petNombre">Tu nombre <span>(opcional)</span></label>
-            <input class="entrada" id="petNombre" type="text" autocomplete="name" placeholder="Hna. María">
+            <input class="entrada" id="petNombre" type="text" maxlength="60" autocomplete="name" placeholder="Hna. María">
           </div>
           <div class="campo">
             <label for="petTexto">Petición de oración</label>
-            <textarea class="entrada" id="petTexto" rows="4" aria-describedby="petError" placeholder="Escribe aquí por qué quieres que oremos"></textarea>
+            <textarea class="entrada" id="petTexto" rows="4" maxlength="600" aria-describedby="petError" placeholder="Escribe aquí por qué quieres que oremos"></textarea>
             <p class="error" id="petError" hidden>Escribe tu petición antes de enviarla.</p>
           </div>
-          <label class="check"><input type="checkbox" id="petConf"> <span>Es confidencial: pido que no se comparta con la congregación.</span></label>
-          <button class="btn btn-bloque" type="submit" style="margin-top:20px">
+          <fieldset class="campo opciones-pet">
+            <legend>¿Se puede compartir con la iglesia?</legend>
+            <label class="opcion"><input type="radio" name="petModo" value="nombre" checked><span><b>Sí, con mi nombre</b><small>Aparece en «Pedidos de los hermanos».</small></span></label>
+            <label class="opcion"><input type="radio" name="petModo" value="anonimo"><span><b>Sí, pero sin mi nombre</b><small>Aparece como «Un hermano/a pide oración».</small></span></label>
+            <label class="opcion"><input type="radio" name="petModo" value="privada"><span><b>No, es privada</b><small>Solo la leen el pastor y los encargados.</small></span></label>
+          </fieldset>
+          <button class="btn btn-bloque" type="submit" id="petEnviar" style="margin-top:20px">
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-            Enviar por WhatsApp
+            <span>Enviar petición</span>
           </button>
           <p class="confirmacion" id="petOk" hidden role="status">
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-            <span>Abrimos WhatsApp con tu mensaje. Para completar la petición, toca <b>Enviar</b> en WhatsApp.</span>
+            <span id="petOkTxt">¡Recibimos tu petición! Estaremos orando por ti.</span>
           </p>
+          <p class="pet-wsp"><button type="button" class="enlace" id="petWsp">¿Prefieres enviarla por WhatsApp?</button></p>
         </form>
       </div>
     </section>
@@ -419,7 +440,7 @@
 <script data-goatcounter="https://iepilanc.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="js/datos.js?v=33"></script>
 <script src="js/agenda-datos.js?v=33"></script>
-<script src="js/app.js?v=36"></script>
+<script src="js/app.js?v=39"></script>
 <script src="js/agenda.js?v=33"></script>
 <script src="js/registro.js?v=33"></script>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
@@ -431,6 +452,7 @@
 <script src="js/navidad.js?v=34"></script>
 <script src="js/letras.js?v=1"></script>
 <script src="js/noticias.js?v=1"></script>
+<script src="js/pedidos.js?v=1"></script>
 <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); }); }
 </script>

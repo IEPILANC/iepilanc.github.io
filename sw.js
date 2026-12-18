@@ -1,6 +1,6 @@
 // Guarda la app para que abra sin internet y busca la versión nueva cuando hay conexión.
-const CACHE = 'iepi-lanc-v44';
-const ARCHIVOS = ['./', 'index.html', 'css/app.css?v=38', 'js/datos.js?v=33', 'js/app.js?v=36', 'js/agenda-datos.js?v=33', 'js/agenda.js?v=33', 'js/registro.js?v=33', 'js/avisos.js?v=33', 'js/radio.js?v=33', 'js/vivo.js?v=33', 'js/clima.js?v=33', 'js/chat-acceso.js?v=33', 'js/navidad.js?v=34', 'js/letras.js?v=1', 'js/noticias.js?v=1', 'img/logo.jpg', 'manifest.json', 'icono-192.png', 'icono-512.png'];
+const CACHE = 'iepi-lanc-v45';
+const ARCHIVOS = ['./', 'index.html', 'css/app.css?v=39', 'js/datos.js?v=33', 'js/app.js?v=39', 'js/agenda-datos.js?v=33', 'js/agenda.js?v=33', 'js/registro.js?v=33', 'js/avisos.js?v=33', 'js/radio.js?v=33', 'js/vivo.js?v=33', 'js/clima.js?v=33', 'js/chat-acceso.js?v=33', 'js/navidad.js?v=34', 'js/letras.js?v=1', 'js/noticias.js?v=1', 'js/pedidos.js?v=1', 'img/logo.jpg', 'manifest.json', 'icono-192.png', 'icono-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)));
   self.skipWaiting();
