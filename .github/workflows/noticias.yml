@@ -1,0 +1,29 @@
+# Actualiza la línea de noticias cristianas (Protestante Digital) cuatro veces al día.
+name: Noticias cristianas
+on:
+  schedule:
+    - cron: '23 10,15,20,1 * * *'   # aprox. 7:23, 12:23, 17:23 y 22:23 en Chile
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: noticias
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Traer titulares
+        run: node herramientas/noticias.mjs
+      - name: Guardar noticias.json si cambió
+        run: |
+          if [ -n "$(git status --porcelain -- noticias.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add noticias.json
+            git commit -m "Actualiza noticias cristianas"
+            git pull --rebase -q origin main
+            git push
+          fi

@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&display=swap" media="print" onload="this.media='all'">
-<link rel="stylesheet" href="css/app.css?v=37">
+<link rel="stylesheet" href="css/app.css?v=38">
 </head>
 <body>
 
@@ -106,6 +106,21 @@
     <section class="bloque" id="semanaBox" hidden aria-labelledby="tSemana">
       <h2 id="tSemana">Cultos de esta semana</h2>
       <ul class="filas" id="semana"></ul>
+    </section>
+
+    <section class="bloque" id="noticiasBox" hidden aria-labelledby="tNoticias">
+      <div class="bloque-cab"><h2 id="tNoticias">Noticias cristianas</h2></div>
+      <div class="tarjeta noticias">
+        <div class="ticker" id="ticker" aria-hidden="true">
+          <span class="ticker-chip"><span class="radio-vivo"></span>Al día</span>
+          <div class="ticker-ventana"><div class="ticker-pista" id="tickerPista"></div></div>
+        </div>
+        <ul class="noticias-lista" id="noticiasLista"></ul>
+        <div class="noticias-pie">
+          <button class="btn btn-sec" type="button" id="noticiasMas" hidden>Ver más noticias</button>
+          <span class="muted">Fuente: <a href="https://protestantedigital.com" target="_blank" rel="noopener">Protestante Digital</a></span>
+        </div>
+      </div>
     </section>
 
     <section class="bloque" aria-labelledby="tAgenda">
@@ -415,6 +430,7 @@
 <script src="js/chat-acceso.js?v=33"></script>
 <script src="js/navidad.js?v=34"></script>
 <script src="js/letras.js?v=1"></script>
+<script src="js/noticias.js?v=1"></script>
 <script>
 if ('serviceWorker' in navigator) { window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js'); }); }
 </script>
