@@ -366,6 +366,13 @@
       "motivo": "Este sábado el Culto Navideño es a las 18:00 hrs, con la tradicional leche con chocolate."
     },
     {
+      "fecha": "2026-12-20",
+      "culto": "culto-domingo",
+      "estado": "reprogramada",
+      "hora_nueva": "11:00",
+      "motivo": "Este domingo el culto dominical es a las 11:00 hrs."
+    },
+    {
       "fecha": "2026-12-24",
       "culto": "culto-jueves",
       "estado": "cancelada",
