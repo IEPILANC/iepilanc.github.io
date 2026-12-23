@@ -1,8 +1,43 @@
 {
-  "actualizado": "2026-12-22T17:35:45.825Z",
+  "actualizado": "2026-12-23T17:25:13.747Z",
   "fuente": "Protestante Digital",
   "sitio": "https://protestantedigital.com",
   "noticias": [
+    {
+      "titulo": "La economía del pesebre",
+      "enlace": "https://protestantedigital.com/discipulado-financiero/73017/la-economia-del-pesebre",
+      "fecha": "2026-12-23T16:41:41.000Z",
+      "resumen": "Del mes&oacute;n sin lugar a los tesoros de los magos, los protagonistas de la Navidad nos invita...",
+      "fuente": "Protestante Digital"
+    },
+    {
+      "titulo": "Dios con nosotros en la era de la inteligencia artificial",
+      "enlace": "https://protestantedigital.com/editorial/73016/dios-con-nosotros-en-la-era-de-la-inteligencia-artificial",
+      "fecha": "2026-12-23T16:23:21.000Z",
+      "resumen": "Podemos fabricar m&aacute;quinas cada vez m&aacute;s inteligentes, pero no una esperanza. La Navi...",
+      "fuente": "Protestante Digital"
+    },
+    {
+      "titulo": "‘The Chosen’ invita a las iglesias a ir juntas al cine al estreno de “Crucifixión”",
+      "enlace": "https://protestantedigital.com/espana/73015/the-chosen-invita-a-las-iglesias-a-ir-juntas-al-cine-al-estreno-de-crucifixion",
+      "fecha": "2026-12-23T10:31:01.000Z",
+      "resumen": "La serie abrir&aacute; en las pr&oacute;ximas semanas un registro para que iglesias y comunidades...",
+      "fuente": "Protestante Digital"
+    },
+    {
+      "titulo": "“Las calumnias contra los evangélicos son las mismas que en el siglo XIX, con nuevos disfraces”",
+      "enlace": "https://protestantedigital.com/espana/72986/las-calumnias-contra-los-evangelicos-son-las-mismas-que-en-el-siglo-xix-con-nuevos-disfraces",
+      "fecha": "2026-12-23T10:14:28.000Z",
+      "resumen": "Jos&eacute; Pablo S&aacute;nchez publica un libro de divulgaci&oacute;n sobre la historia, las cr...",
+      "fuente": "Protestante Digital"
+    },
+    {
+      "titulo": "Seis meses después de los terremotos en Venezuela, “las iglesias locales desempeñan un papel fundamental”",
+      "enlace": "https://protestantedigital.com/internacional/73011/seis-meses-despues-de-los-terremotos-en-venezuela-iglesias-locales-desempenan-un-papel-fundamental",
+      "fecha": "2026-12-22T19:33:00.000Z",
+      "resumen": "Alianza Solidaria, junto con la Fundaci&oacute;n Doulos, contin&uacute;a trabajando en las zonas ...",
+      "fuente": "Protestante Digital"
+    },
     {
       "titulo": "“Siente a un pobre en su mesa”",
       "enlace": "https://protestantedigital.com/martes/73013/siente-a-un-pobre-en-su-mesa",
@@ -50,41 +85,6 @@
       "enlace": "https://protestantedigital.com/espana/73003/en-marcha-la-primera-encuesta-nacional-sobre-mujeres-evangelicas-en-espana",
       "fecha": "2026-12-21T10:12:23.000Z",
       "resumen": "&ldquo;Necesitamos datos para que nuestras afirmaciones se basen en hechos y no en suposiciones&r...",
-      "fuente": "Protestante Digital"
-    },
-    {
-      "titulo": "Dénia: un Belén Viviente en el bosque para “poner en el centro” a Jesucristo",
-      "enlace": "https://protestantedigital.com/espana/72992/un-belen-viviente-en-el-bosque-para-poner-en-el-centro-a-jesucristo",
-      "fecha": "2026-12-21T10:05:13.000Z",
-      "resumen": "Los estudiantes de ESO recorren en cuatro actos la historia de la Navidad, desde las profec&iacut...",
-      "fuente": "Protestante Digital"
-    },
-    {
-      "titulo": "Cuando la fragilidad se convierte en un gran tesoro",
-      "enlace": "https://protestantedigital.com/pensando-en-todos/73004/cuando-la-fragilidad-se-convierte-en-un-gran-tesoro",
-      "fecha": "2026-12-21T09:21:20.000Z",
-      "resumen": "Cr&oacute;nica del Consejo Internacional de Fe y Luz, que reuni&oacute; en Egipto a m&aacute;s de...",
-      "fuente": "Protestante Digital"
-    },
-    {
-      "titulo": "“Para millones de personas, la respuesta a la pregunta ‘¿dónde pasas las tardes?’ es el nombre de un videojuego”",
-      "enlace": "https://protestantedigital.com/sociedad/72984/para-millones-de-personas-la-respuesta-a-la-pregunta-donde-pasas-las-tardes-es-el-nombre-de-un-videojuego",
-      "fecha": "2026-12-18T16:56:52.000Z",
-      "resumen": "Los que no est&aacute;n familiarizados con los videojuegos subestiman el impacto de una indu...",
-      "fuente": "Protestante Digital"
-    },
-    {
-      "titulo": "“Las calumnias contra los evangélicos son las mismas que en el siglo XIX, con nuevos disfraces”",
-      "enlace": "https://protestantedigital.com/espana/72986/las-calumnias-contra-los-evangelicos-son-las-mismas-que-en-el-siglo-xix-con-nuevos-disfraces",
-      "fecha": "2026-12-18T09:23:09.000Z",
-      "resumen": "Jos&eacute; Pablo S&aacute;nchez publica un libro de divulgaci&oacute;n sobre la historia, las cr...",
-      "fuente": "Protestante Digital"
-    },
-    {
-      "titulo": "Cuando el trabajo duele: resiliencia y esperanza en medio de las dificultades",
-      "enlace": "https://protestantedigital.com/espana/72983/cuando-el-trabajo-duele-resiliencia-y-esperanza-en-medio-de-las-dificultades",
-      "fecha": "2026-12-17T17:31:40.000Z",
-      "resumen": "Unos 360 profesionales cristianos fueron desafiados a convertir el lugar de trabajo en un es...",
       "fuente": "Protestante Digital"
     }
   ]
