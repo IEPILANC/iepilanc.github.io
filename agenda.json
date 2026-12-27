@@ -279,6 +279,87 @@
       "fecha": "2026-12-29",
       "hora": "19:30",
       "titulo": "Servicio culto fin de año"
+    },
+    {
+      "fecha": "2027-01-02",
+      "hora": "19:30",
+      "coordinador": "Gloria Ramírez",
+      "predicador": "Ricardo Fica"
+    },
+    {
+      "fecha": "2027-01-03",
+      "hora": "10:30",
+      "coordinador": "Rosa Vega",
+      "predicador": "Pedro Espinoza"
+    },
+    {
+      "fecha": "2027-01-07",
+      "hora": "19:30",
+      "titulo": "Semana de Confraternidad",
+      "predicador": "Grupo de Juventud"
+    },
+    {
+      "fecha": "2027-01-09",
+      "hora": "19:30",
+      "titulo": "Semana de Confraternidad"
+    },
+    {
+      "fecha": "2027-01-10",
+      "hora": "10:30",
+      "titulo": "Semana de Confraternidad"
+    },
+    {
+      "fecha": "2027-01-14",
+      "hora": "19:30",
+      "coordinador": "Grupo de Juventud",
+      "predicador": "Visita"
+    },
+    {
+      "fecha": "2027-01-16",
+      "hora": "19:30",
+      "coordinador": "Ester Grandon",
+      "predicador": "Viviana Silva"
+    },
+    {
+      "fecha": "2027-01-17",
+      "hora": "10:30",
+      "coordinador": "Alfonso Reyes",
+      "predicador": "Alfonso Reyes"
+    },
+    {
+      "fecha": "2027-01-21",
+      "hora": "19:30",
+      "coordinador": "Obdulia Diaz",
+      "predicador": "Fabiola Valenzuela"
+    },
+    {
+      "fecha": "2027-01-23",
+      "hora": "19:30",
+      "coordinador": "Josué Caamaño",
+      "predicador": "David Padilla"
+    },
+    {
+      "fecha": "2027-01-24",
+      "hora": "10:30",
+      "coordinador": "Marta Reyes",
+      "predicador": "Christian Vasques"
+    },
+    {
+      "fecha": "2027-01-28",
+      "hora": "19:30",
+      "coordinador": "Viviana Mora",
+      "predicador": "Rosa Andaur"
+    },
+    {
+      "fecha": "2027-01-30",
+      "hora": "19:30",
+      "titulo": "Servicio de Primicias"
+    },
+    {
+      "fecha": "2027-01-31",
+      "hora": "10:30",
+      "coordinador": "Jorge Novoa A.",
+      "predicador": "Jorge Novoa A."
     }
   ],
   "excepciones_cultos": [
@@ -385,6 +466,13 @@
       "estado": "cancelada",
       "titulo": "Víspera de Año Nuevo",
       "motivo": "Víspera de Año Nuevo: no hay servicio."
+    },
+    {
+      "fecha": "2027-01-01",
+      "culto": "culto-jueves",
+      "estado": "cancelada",
+      "titulo": "Año Nuevo",
+      "motivo": "Año Nuevo: no hay servicio."
     }
   ],
   "actividades": [
@@ -514,6 +602,16 @@
       ],
       "descripcion": "Charla de Teología y Sociedad. Entrada liberada, invitación abierta a todo público.",
       "imagen": "afiche-pentecostalismo-2026-11-27.jpg",
+      "estado": "publicada"
+    },
+    {
+      "id": "2027-01-07-semana-confraternidad",
+      "titulo": "Semana de Confraternidad",
+      "categoria": "jovenes",
+      "inicio": "2027-01-07",
+      "fin": "2027-01-10",
+      "lugar": "templo",
+      "descripcion": "Del jueves 7 al domingo 10 de enero: Semana de Confraternidad. El jueves 7 predica el Grupo de Juventud.",
       "estado": "publicada"
     }
   ]
