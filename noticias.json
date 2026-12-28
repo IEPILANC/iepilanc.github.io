@@ -1,13 +1,27 @@
 {
-  "actualizado": "2026-12-27T23:59:24.553Z",
+  "actualizado": "2026-12-28T20:52:26.320Z",
   "fuente": "Protestante Digital",
   "sitio": "https://protestantedigital.com",
   "noticias": [
+    {
+      "titulo": "Lo más leído de 2026 en Evangelical Focus",
+      "enlace": "https://protestantedigital.com/actualidad/73025/lo-mas-leido-de-2026-en-evangelical-focus",
+      "fecha": "2026-12-28T18:33:00.000Z",
+      "resumen": "Entre los m&aacute;s de 500 contenidos publicados en 2026, estas tres noticias y dos columnas de ...",
+      "fuente": "Protestante Digital"
+    },
     {
       "titulo": "Los alemanes se oponen a cambiar el nombre de la Navidad, pero pocos van a la iglesia en estas fechas",
       "enlace": "https://protestantedigital.com/internacional/73010/los-alemanes-se-oponen-a-cambiar-el-nombre-de-la-navidad-pero-pocos-van-a-la-iglesia-en-estas-fechas",
       "fecha": "2026-12-27T23:43:56.000Z",
       "resumen": "Los j&oacute;venes son los que est&aacute;n m&aacute;s dispuestos a asistir a la iglesia en Navid...",
+      "fuente": "Protestante Digital"
+    },
+    {
+      "titulo": "Navidad entre los escombros",
+      "enlace": "https://protestantedigital.com/infancia-plena/73032/navidad-entre-los-escombros",
+      "fecha": "2026-12-26T11:44:37.000Z",
+      "resumen": "C&oacute;mo se vive la Navidad, seis meses despu&eacute;s de los terremotos en Venezuela, desde u...",
       "fuente": "Protestante Digital"
     },
     {
@@ -71,20 +85,6 @@
       "enlace": "https://protestantedigital.com/internacional/72940/nancy-lefevre-dirigira-la-oficina-de-la-alianza-evangelica-mundial-en-ginebra",
       "fecha": null,
       "resumen": "El organismo &ldquo;apoya a los cristianos que sufren presiones y persecuciones, defendiendo sus ...",
-      "fuente": "Protestante Digital"
-    },
-    {
-      "titulo": "Más de 90 muertos en ataques contra comunidades cristianas en Nigeria, entre ellos un pastor quemado vivo",
-      "enlace": "https://protestantedigital.com/internacional/72935/mas-de-90-muertos-en-ataques-contra-comunidades-cristianas-en-el-centro-de-nigeria-entre-ellos-un-pastor-quemado-vivo",
-      "fecha": null,
-      "resumen": "Los ataques, atribuidos a milicianos fulani, afectaron a once comunidades de Plateau. El gobernad...",
-      "fuente": "Protestante Digital"
-    },
-    {
-      "titulo": "A pesar de la crisis, en Venezuela “la esperanza de los niños no se pierde”",
-      "enlace": "https://protestantedigital.com/internacional/72909/cinco-meses-despues-de-los-terremotos-la-guaira-sigue-en-emergencia-esta-no-es-una-tragedia-a-corto-plazo",
-      "fecha": null,
-      "resumen": "World Vision Venezuela ha atendido junto a las iglesias a m&aacute;s de 38.500 familias desde los...",
       "fuente": "Protestante Digital"
     }
   ]
